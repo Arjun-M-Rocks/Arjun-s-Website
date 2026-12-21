@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Blog - Arjun Manoj</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/mykeys.js?v=6"></script>
+
+  <style>
+    /* Same green header as the homepage. This overrides the
+       hot pink header from style.css because it comes later. */
+    header {
+      background-color: rgb(125, 255, 105);
+    }
+
+    /* Each blog post is a pink box */
+    .post {
+      max-width: 600px;
+      margin: 0 auto 20px;
+      padding: 15px 20px;
+      text-align: left;
+      background-color: rgb(255, 235, 245);
+      border-radius: 10px;
+    }
+
+    .post h2 {
+      margin: 0;
+    }
+
+    .post .date {
+      color: grey;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>My Blog</h1>
+  </header>
+
+  <main>
+    <p>Welcome to my blog! Here's what I've been up to.</p>
+
+    <!-- HOW TO ADD A POST:
+         Copy one whole <div class="post"> ... </div> box,
+         paste it right under this comment (so newest is on top),
+         then change the title, date and words. -->
+
+    <div class="post">
+      <h2>My first post</h2>
+      <p class="date">December 21, 2026</p>
+      <p>Today I started a blog on my website!</p>
+    </div>
+
+    <a href="index.html">Back to the home page</a>
+  </main>
+
+  <footer style="background-color: grey; text-align: center; padding: 10px; margin-top: 20px;">
+    <p>© 2026 Arjun Manoj. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
