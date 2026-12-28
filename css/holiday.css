@@ -1,0 +1,17 @@
+/* Holiday header: every page links to this file.
+   After the holidays, take out the links and this file. */
+
+header {
+  animation: holiday-flash 2s infinite;
+}
+
+/* Green for 1 second, then red for 1 second, then repeat */
+@keyframes holiday-flash {
+  0%, 49%   { background-color: #7DFF69; }
+  50%, 100% { background-color: red; }
+}
+
+/* No flashing for visitors who turned animations off */
+@media (prefers-reduced-motion: reduce) {
+  header { animation: none; }
+}
